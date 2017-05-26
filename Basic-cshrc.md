@@ -6,10 +6,12 @@
 `set prompt = "[PrashanthK@%m %c4 ]"`
  
 **# Auto complete and display files/folders**
+
 `set filec`
 `set autolist`
 
 **# Basic Aliases**
+
 `alias h        'history'`
 `alias c        'clear'`
 `alias ll       "ls -l"`
@@ -20,5 +22,6 @@
 `alias mv       'mv -i'`
  
 **# GVIM Editor Settings**
+
 `setenv EDITOR vim`
 `alias g   '/usr/bin/gvim'`
