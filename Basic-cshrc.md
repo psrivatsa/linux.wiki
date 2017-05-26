@@ -7,7 +7,7 @@
  
 **# Auto complete and display files/folders**
 
-`set filec`    #
+`set filec` 
 `set autolist` #
 
 **# Basic Aliases**
