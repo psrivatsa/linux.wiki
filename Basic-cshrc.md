@@ -1,5 +1,6 @@
 **# Basic permission/prompt settings**
-`set nobeep                     ## Doesn't beep you on file expansion        `
+
+`set nobeep`                    ## Doesn't beep you on file expansion        
 `umask  002                     ## Set default file permissions (rw-rw-r--)  `
 `set history = 100              ## Default number of history lines          `
 `set prompt = "[PrashanthK@%m %c4 ]"`
