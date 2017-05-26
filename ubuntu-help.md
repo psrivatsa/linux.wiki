@@ -1,1 +1,1 @@
-* [[Basic cshrc]]
+* [[basic .cshrc]]
