@@ -1,3 +1,3 @@
-Welcome to the linux wiki!
+# Welcome to the linux wiki!
 
-[[ubuntu-help]]
+* [[ubuntu-help]]
