@@ -1,14 +1,14 @@
-**GVIM**  
-%% Remove default vim-gnome  
+**_GVIM_**  
+%% _Remove default vim-gnome _ 
 `sudo apt-get -y remove vim-gnome`  
-%% install GTK gvim  
+%% _install GTK gvim_  
 `sudo apt-get install vim-gtk`  
 
-**FIREFOX**  
+**_FIREFOX_**  
 `sudo apt-get update`  
 `sudo apt-get install firefox firefox-locale-en`  
 
-**STICKY NOTES**  
+**_STICKY NOTES_**  
 `sudo add-apt-repository ppa:umang/indicator-stickynotes`  
 `sudo apt-get update`  
 `sudo apt-get install indicator-stickynotes`  
