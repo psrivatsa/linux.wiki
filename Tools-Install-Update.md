@@ -36,6 +36,8 @@ Add line 'Vncviewer*grabKeyboard: true' in .Xresources file in home area
 `sudo apt-get install octave`  
 % _Communications package_  
 `sudo apt-get install octave-communications`  
+% _Image Processing package_  
+`sudo apt-get install octave-image`  
 
 **TERMINATOR**  
 `sudo apt-get update`  
