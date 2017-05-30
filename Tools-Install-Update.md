@@ -35,3 +35,6 @@ Add line 'Vncviewer*grabKeyboard: true' in .Xresources file in home area
 `sudo apt-get update`  
 `sudo apt-get install octave`  
 
+**TERMINATOR**  
+`sudo apt-get update`  
+`sudo apt-get install terminator`  
