@@ -30,4 +30,8 @@ Add line 'Vncviewer*grabKeyboard: true' in .Xresources file in home area
 
 % _If not able to login to vncservers check if router is restricting connections_  
 
+**OCTAVE**  
+`sudo apt-add-repository ppa:octave/stable`  
+`sudo apt-get update`  
+`sudo apt-get install octave`  
 
