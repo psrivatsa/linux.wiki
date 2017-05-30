@@ -1,3 +1,3 @@
-**FIREFOX**
-`sudo apt-get update`
-`sudo apt-get install firefox firefox-locale-en`
+**FIREFOX** <br>
+`sudo apt-get update` <br>
+`sudo apt-get install firefox firefox-locale-en` <br>
