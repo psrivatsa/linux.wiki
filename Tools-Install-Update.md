@@ -13,14 +13,14 @@
 `sudo apt-get update`  
 `sudo apt-get install indicator-stickynotes`  
 
-**tight vnc**  
+**TIGHT VNC**  
 `sudo apt-get update`  
 `sudo apt-get install xfce4 xfce4-goodies tightvncserver`  
 
 % _display full screen and keyboard problem in tightvnc_  
 Add line 'Vncviewer*grabKeyboard: true' in .Xresources file in home area  
 
-**real vnc viewer**  
+**REAL VNC VIEWER**  
 % _remove tightvnc viewer first_  
 `sudo apt-get -y remove xtightvncviewer`  
 
