@@ -13,7 +13,7 @@
 `sudo apt-get update`  
 `sudo apt-get install indicator-stickynotes`  
 
-**TIGHT VNC**  
+[**TIGHT VNC**](https://knowledgelayer.softlayer.com/learning/tightvnc-server-ubuntu-1604)   
 `sudo apt-get update`  
 `sudo apt-get install xfce4 xfce4-goodies tightvncserver`  
 
