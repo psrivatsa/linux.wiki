@@ -1,5 +1,5 @@
 **_GVIM_**  
-%% _Remove default vim-gnome _ 
+%% _Remove default vim-gnome_   
 `sudo apt-get -y remove vim-gnome`  
 %% _install GTK gvim_  
 `sudo apt-get install vim-gtk`  
