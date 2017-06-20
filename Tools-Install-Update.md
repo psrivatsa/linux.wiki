@@ -42,3 +42,7 @@ Add line 'Vncviewer*grabKeyboard: true' in .Xresources file in home area
 **TERMINATOR**  
 `sudo apt-get update`  
 `sudo apt-get install terminator`  
+
+**TKDIFF**  
+`sudo apt-get update`  
+`sudo apt-get install tkdiff`  
