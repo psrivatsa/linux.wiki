@@ -46,3 +46,7 @@ Add line 'Vncviewer*grabKeyboard: true' in .Xresources file in home area
 **TKDIFF**  
 `sudo apt-get update`  
 `sudo apt-get install tkdiff`  
+
+**MELD**  
+`sudo apt-get update`  
+`sudo apt-get install meld`  
